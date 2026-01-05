@@ -1,0 +1,77 @@
+/* #000000 - black
+#4A70A9 - dark blue
+#8FABD4 - light blue
+#EFECE3 - off white */
+:root {
+  --bg: #efece3;
+  --txt-color: #000000;
+  --lightbl: #8fabd4;
+  --darkbl: #4a70a9;
+}
+* {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg);
+  font-family: "Poppins", "Courier New", sans-serif;
+  font-style: normal;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  
+}
+
+.header {
+  margin: 1.2rem;
+}
+
+.start {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.focus-note{
+    margin: 2rem;
+    font-size: 1.2rem;
+    text-align: center;
+}
+
+#startButton {
+    margin: 1rem;
+    width: 6em;
+    height: 3em;
+    background-color: var(--lightbl);
+    border-radius: 5px;
+    border-style: none;
+    color: var(--txt-color);
+    transition:  all 0.2s ease;
+    font-weight: 500;
+    font-size: 1rem;
+}
+
+#startButton:hover {
+    background-color: var(--darkbl);
+    color: var(--bg);
+    cursor: pointer;
+    height: 3.5rem;
+    font-size: 1.2rem;
+}
+
+#timer {
+    font-size: 1.5rem;
+    font-weight: 400;
+}
+
+#timer.time-up, #timer.lost-focus {
+    color: red;
+}
+
+#canvas-ui{
+  display: none;
+}
+
